@@ -1,0 +1,25 @@
+.registration-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: cursive;
+}
+.form-section {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+.image-section img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.btn-custom {
+  background-color: rgba(255, 47, 0, 0.904);
+  color: #fff;
+}
+.btn-custom:hover {
+  background-color: rgba(255, 47, 0, 0.904);
+}
